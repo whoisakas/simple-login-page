@@ -4,7 +4,7 @@ function login(){
     const msg = document.getElementById("msg");
 
     // demo credentials
-    if(user === "admin" && pass === "1234"){
+    if((user === "admin" && pass === "1234")||(user==="akash"&& pass==="1234")){
         msg.style.color = "lightgreen";
         msg.innerText = "Login Successful ✅";
     }else{
